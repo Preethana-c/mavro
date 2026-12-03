@@ -1,0 +1,15 @@
+# Core (enough for projection, fusion, calibration and tests/test_smoke.py)
+numpy
+opencv-python
+pyyaml
+pytest
+
+# Detection / segmentation (torch is preinstalled on Colab; install it yourself elsewhere)
+torch
+torchvision
+ultralytics          # YOLOv8n-seg, and the fallback loader for YOLOv5
+# extra packages the YOLOv5 torch.hub code imports
+gitpython
+pandas
+seaborn
+thop
